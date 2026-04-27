@@ -1,0 +1,191 @@
+body{
+padding: 50px;
+background-color: grey;
+
+}
+.content_circle{
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+    border-radius: 0px;
+    position: relative;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    right: 0;
+animation-timing-function: linear;
+    animation-name: circle;
+    animation-duration:4s;
+    animation-iteration-count: infinite;
+    
+}
+@keyframes circle{
+0%{
+background-color: red;
+left:0;
+top: 0;
+bottom: 0;
+right: 0;
+}
+
+12%{
+background-color: rgb(255, 89, 89);
+left: 300px;
+}
+25%{
+    background-color: rgb(255, 172, 186);
+    left: 600px;
+top: 0;
+    
+}
+37%{
+    background-color: rgb(88, 62, 78);
+    top: 225px;
+left: 600px;
+}
+50%{
+    background-color: black;
+    top: 450px;
+    left: 600px;
+    
+}
+63%{
+    background-color: rgb(128, 75, 0);
+    left: 300px;
+    top: 450px;
+   
+}
+75%{
+    background-color: rgb(226, 102, 0);
+   top: 450px;
+    left: 0;
+    
+    
+   
+}
+88%{
+    background-color: orange;
+    left: 0px;
+    top: 225px;
+    
+    
+}
+100%{
+    background-color: red;
+    left: 0;
+    top: 0;
+    
+}
+
+
+
+
+
+
+
+
+
+}
+
+.wrapper{
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    width: 800px;
+    height: 650px;
+    margin: auto;
+    border: 2px solid black;
+    background-color: white;
+    padding: 20px;
+}
+
+h1{
+    font-size: 90px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
